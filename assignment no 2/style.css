@@ -1,0 +1,296 @@
+/* General Page Styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #b7d9f3; /* Light Soft Blue */
+}
+
+/* Main Container */
+.container {
+    text-align: center;
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Main Heading */
+h1 {
+    font-size: 34px;
+    font-weight: bold;
+    color: #102753; /* Deep Navy */
+    margin-bottom: 15px;
+}
+
+/* Paragraph Text */
+.sub-text {
+    font-size: 15px;
+    color: #092e94;
+    max-width: 650px;
+    margin: 10px auto 20px;
+    line-height: 1.5;
+}
+
+/* Main Button */
+.btn {
+    display: inline-block;
+    background-color: #1c576e; 
+    color: white;
+    padding: 12px 35px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #1c576e;
+}
+
+/* Image Section */
+.img-box img {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+/* Black Box Section */
+.black-box {
+    background-color: #1c576e; /* Matte Black */
+    color: white;
+    margin-top: 50px;
+    border-radius: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 25px;
+}
+
+/* Black Section Image */
+.black-box img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+}
+
+/* Black Section Content */
+.black-content {
+    flex: 1;
+    padding: 20px;
+    text-align: left;
+}
+
+.black-content h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.black-content p {
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+/* Learn More Button */
+.learn-btn {
+    display: inline-block;
+    background-color: #fdffff; /* Neon Green */
+    color: rgb(25, 81, 114);
+    padding: 10px 22px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.learn-btn:hover {
+    background-color: #fdfeff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .black-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .black-content {
+        text-align: center;
+    }
+}
+
+.features-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.features-section h2 {
+    font-size: 30px;
+    color: #0A1A3A;
+    margin-bottom: 40px;
+}
+
+.features-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 4px 15px #1c576e;
+    text-align: center;
+}
+
+.feature-card h3 {
+    color: #0A1A3A;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: #092e94;
+    line-height: 1.4;
+}
+.testimonials-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #DFF1FB;
+}
+
+.testimonials-section h2 {
+    font-size: 30px;
+    color: #0A1A3A;
+    margin-bottom: 40px;
+}
+
+.testimonials-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.testimonial-card {
+    background: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 12px;
+    font-style: italic;
+    box-shadow: 0 4px 15px #1c576e;
+}
+
+.testimonial-card span {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #092e94;
+}
+.pricing-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.pricing-section h2 {
+    font-size: 30px;
+    color: #0A1A3A;
+    margin-bottom: 40px;
+}
+
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.pricing-card {
+    background: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #1c576e;
+}
+
+.pricing-card.highlight {
+    background: #1c576e;
+    color: white;
+}
+
+.pricing-card h3 {
+    margin-bottom: 10px;
+}
+
+.price-btn {
+    display: inline-block;
+    margin-top: 15px;
+    background-color: #0A1A3A;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pricing-card.highlight .price-btn {
+    background: white;
+    color: #102753;
+}
+/* ⭐ FOOTER SECTION */
+.footer {
+    background-color: #1c576e; /* Deep Navy */
+    color: white;
+    padding: 50px 20px 20px;
+    margin-top: 60px;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.footer-about,
+.footer-links,
+.footer-social {
+    width: 260px;
+}
+
+.footer-about h3 {
+    margin-bottom: 10px;
+}
+
+.footer-links h4,
+.footer-social h4 {
+    margin-bottom: 12px;
+}
+
+.footer-links a,
+.footer-social a {
+    display: block;
+    color: #CCCCCC;
+    text-decoration: none;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover,
+.footer-social a:hover {
+    color: #102753; /* Neon Green */
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 30px;
+    color: #DDDDDD;
+    font-size: 14px;
+}
+
